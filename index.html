@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>廖德海 | 个人主页</title>
+    <meta
+      name="description"
+      content="廖德海，长沙理工大学水利与海洋工程学院讲师。研究方向包括陆面水热碳耦合、土壤水分数据同化、智能灌溉与作物产量估算。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">L</span>
+        <span>廖德海</span>
+      </a>
+      <nav aria-label="页面导航">
+        <a href="#research">研究方向</a>
+        <a href="#publications">代表论文</a>
+        <a href="#outputs">科研成果</a>
+        <a href="#experience">经历</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">长沙理工大学 · 水利与海洋工程学院</p>
+          <h1>廖德海</h1>
+          <p class="role">讲师 · 水利工程博士</p>
+          <p class="intro">
+            聚焦农田水文过程、陆面水热碳耦合与数据同化方法，面向气候变化背景下的灌溉效益、土壤水分模拟、作物生产力与农业水资源优化配置开展研究。
+          </p>
+          <div class="hero-actions" aria-label="核心信息">
+            <a class="primary-action" href="#publications">查看代表成果</a>
+            <a class="secondary-action" href="#research">研究兴趣</a>
+          </div>
+        </div>
+
+        <div class="science-panel" aria-label="科研主题图案">
+          <div class="panel-topline">
+            <span>VIC · Dual EnKF · GPP</span>
+            <span>Water · Heat · Carbon</span>
+          </div>
+          <svg class="research-map" viewBox="0 0 680 520" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">水文与农业生态模型图案</title>
+            <desc id="map-desc">图案包含土壤剖面、水分通量、网格化农田和数据同化轨迹。</desc>
+            <defs>
+              <linearGradient id="waterGrad" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#2b7a78" />
+                <stop offset="55%" stop-color="#3aa6a3" />
+                <stop offset="100%" stop-color="#9cc66d" />
+              </linearGradient>
+              <linearGradient id="soilGrad" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0%" stop-color="#eff7f5" />
+                <stop offset="58%" stop-color="#dcece4" />
+                <stop offset="100%" stop-color="#c7a46d" />
+              </linearGradient>
+              <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+                <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#24605d" stroke-opacity=".16" stroke-width="1" />
+              </pattern>
+              <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#163f3d" flood-opacity=".16" />
+              </filter>
+            </defs>
+
+            <rect x="24" y="24" width="632" height="472" rx="28" fill="url(#soilGrad)" filter="url(#softShadow)" />
+            <rect x="62" y="70" width="556" height="198" rx="18" fill="url(#grid)" />
+            <path class="river" d="M60 156 C130 105 166 204 234 152 S350 96 426 154 532 239 620 150" />
+            <path class="river river-thin" d="M76 202 C144 160 194 244 260 203 S378 152 456 207 542 263 610 211" />
+
+            <g class="field-grid">
+              <rect x="92" y="305" width="98" height="72" rx="8" />
+              <rect x="204" y="305" width="98" height="72" rx="8" />
+              <rect x="316" y="305" width="98" height="72" rx="8" />
+              <rect x="428" y="305" width="98" height="72" rx="8" />
+              <rect x="148" y="388" width="98" height="72" rx="8" />
+              <rect x="260" y="388" width="98" height="72" rx="8" />
+              <rect x="372" y="388" width="98" height="72" rx="8" />
+            </g>
+
+            <g class="model-lines">
+              <path d="M118 328 C210 250 302 248 390 328 S520 420 594 342" />
+              <path d="M98 424 C178 358 282 356 346 410 S480 474 562 396" />
+              <path d="M342 92 L342 444" />
+            </g>
+
+            <g class="nodes">
+              <circle cx="118" cy="328" r="9" />
+              <circle cx="252" cy="270" r="7" />
+              <circle cx="390" cy="328" r="9" />
+              <circle cx="526" cy="377" r="7" />
+              <circle cx="342" cy="142" r="8" />
+              <circle cx="342" cy="246" r="6" />
+              <circle cx="342" cy="352" r="8" />
+            </g>
+
+            <g class="labels">
+              <text x="88" y="96">soil moisture</text>
+              <text x="430" y="96">irrigation signal</text>
+              <text x="96" y="292">crop yield</text>
+              <text x="438" y="292">data assimilation</text>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="section metrics" aria-label="概览">
+        <article>
+          <strong>4</strong>
+          <span>篇唯一第一作者代表论文</span>
+        </article>
+        <article>
+          <strong>3</strong>
+          <span>项专利成果</span>
+        </article>
+        <article>
+          <strong>3</strong>
+          <span>项软件著作权</span>
+        </article>
+        <article>
+          <strong>2025</strong>
+          <span>入职长沙理工大学</span>
+        </article>
+      </section>
+
+      <section class="section" id="research">
+        <div class="section-heading">
+          <p class="eyebrow">Research Interests</p>
+          <h2>研究方向</h2>
+        </div>
+        <div class="research-grid">
+          <article>
+            <span class="icon water"></span>
+            <h3>土壤水分与数据同化</h3>
+            <p>基于 Dual EnKF 与 VIC 模型构建状态-参数联合更新方案，提高深层土壤水分模拟精度，并推动方法向区域尺度扩展。</p>
+          </article>
+          <article>
+            <span class="icon carbon"></span>
+            <h3>陆面水热碳耦合</h3>
+            <p>将水热过程模拟与植被生产力模型耦合，量化气候变化背景下灌溉对农田生态系统水、热、碳过程的影响。</p>
+          </article>
+          <article>
+            <span class="icon crop"></span>
+            <h3>蒸散发与灌溉需水</h3>
+            <p>改进蒸散发计算模块，引入 CO2 对叶面积指数和气孔导度的非线性影响，预测农区蒸散发和灌溉需水变化。</p>
+          </article>
+          <article>
+            <span class="icon model"></span>
+            <h3>作物产量估算</h3>
+            <p>利用机器学习方法构建多尺度作物产量估算模型，分析产量估算精度的空间尺度效应。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section publication-band" id="publications">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Publications</p>
+          <h2>代表论文</h2>
+        </div>
+        <div class="publication-list">
+          <article>
+            <span>2024</span>
+            <div>
+              <h3>Improving Subsurface Soil Moisture Estimation Using a 2-Dimensional Data Assimilation Framework Incorporated With a Dual State-Parameter Scheme</h3>
+              <p>Water Resources Research, 60(8) · 唯一第一作者</p>
+            </div>
+          </article>
+          <article>
+            <span>2024</span>
+            <div>
+              <h3>Changing Climate Threatens Irrigation Benefits of Maize Gross Primary Productivity in China</h3>
+              <p>Earth's Future, 12(1) · 唯一第一作者</p>
+            </div>
+          </article>
+          <article>
+            <span>2021</span>
+            <div>
+              <h3>Effects of elevated CO2 on the evapotranspiration over the agricultural land in Northwest China</h3>
+              <p>Journal of Hydrology, 593(125858) · 唯一第一作者</p>
+            </div>
+          </article>
+          <article>
+            <span>2021</span>
+            <div>
+              <h3>Towards crop yield estimation at a finer spatial resolution using machine learning methods over agricultural regions</h3>
+              <p>Theoretical and Applied Climatology, 146(3-4), 1387-1401 · 唯一第一作者</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="outputs">
+        <div class="section-heading">
+          <p class="eyebrow">Outputs</p>
+          <h2>科研成果</h2>
+        </div>
+        <div class="output-columns">
+          <article>
+            <h3>专利</h3>
+            <ul>
+              <li>一种基于土壤墒情和天气预测的智能灌溉系统</li>
+              <li>一种多目标、多尺度的作物种植结构优化方法</li>
+              <li>一种多系统耦合的农艺和节水措施空间优化配置方法</li>
+            </ul>
+          </article>
+          <article>
+            <h3>软件著作权</h3>
+            <ul>
+              <li>基于联合更新的集合卡尔曼滤波同化软件 V1.0</li>
+              <li>基于气孔导度动态调整的蒸散发模拟软件 V1.0</li>
+              <li>基于三维干旱识别的植被受旱概率计算软件 V1.0</li>
+            </ul>
+          </article>
+          <article>
+            <h3>学术会议</h3>
+            <ul>
+              <li>AOGS 2023 · 新加坡</li>
+              <li>AOGS 2021 · 新加坡</li>
+              <li>vEGU21 · 维也纳</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>教育与工作经历</h2>
+        </div>
+        <div class="timeline">
+          <article>
+            <time>2025.05 至今</time>
+            <div>
+              <h3>长沙理工大学</h3>
+              <p>水利与海洋工程学院 · 讲师</p>
+            </div>
+          </article>
+          <article>
+            <time>2019.09 - 2025.01</time>
+            <div>
+              <h3>中国农业大学</h3>
+              <p>水利工程 · 博士</p>
+            </div>
+          </article>
+          <article>
+            <time>2015.09 - 2019.06</time>
+            <div>
+              <h3>中国农业大学</h3>
+              <p>农业水利工程 · 学士</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>廖德海 · 长沙理工大学水利与海洋工程学院</p>
+      <a href="#top">返回顶部</a>
+    </footer>
+  </body>
+</html>
